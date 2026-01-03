@@ -1,0 +1,39 @@
+.header {
+    padding-top: 38px;
+    padding-left: 21px;
+    padding-right: 30px;
+}
+
+.header-nav {
+    list-style-type: none;
+    width: 704.51px;
+}
+
+.header-nav-item {
+    font-weight: 700;
+    font-size: 28px;
+    color: #C8BFBF;
+
+    a {
+        color: #C8BFBF;
+
+        &:hover {
+            color: var(--white);
+        }
+    }
+}
+
+.header-app {
+    display: block;
+    width: 266.19px;
+    margin-left: 56.04px;
+    padding-top: 16px;
+    padding-bottom: 16px;
+    background-color: var(--white);
+    border: none;
+    border-radius: 50px;
+    cursor: pointer;
+    font-weight: 700;
+    font-size: 30px;
+    color: #FAAB34;
+}

@@ -1,0 +1,24 @@
+import './Header.css'
+
+const Header = () => {
+  return (
+    <header className='header d-f jc-sb align-center'>
+        <div><img src="/images/logo.svg" alt="Logo" /></div>
+        <div className="d-f align-center">
+            <nav>
+                <ul className="header-nav d-f jc-sb">
+                    <li className="header-nav-item"><a href="">Home</a></li>
+                    <li className="header-nav-item"><a href="">Our Menu</a></li>
+                    <li className="header-nav-item"><a href="">Offers</a></li>
+                    <li className="header-nav-item"><a href="">About</a></li>
+                    <li className="header-nav-item"><a href="">Franchise</a></li>
+                    <li className="header-nav-item"><a href="">Contact</a></li>
+                </ul>
+            </nav>
+            <button className='header-app'>Download App</button>
+        </div>
+    </header>
+  )
+}
+
+export default Header
