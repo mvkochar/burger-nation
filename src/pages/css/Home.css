@@ -164,17 +164,32 @@
 }
 
 .home-categories .categories-item-one {
-    background: linear-gradient(rgba(0, 0, 0, 0.6), transparent), url("/images/home-categories2.png");
+    background: linear-gradient(rgba(0, 0, 0, 0.6), transparent), url("/images/home-categories2.png") no-repeat;
 }
 
 .home-categories .categories-item-two {
     margin-top: 0;
     padding-bottom: 78.5px;
-    background: linear-gradient(rgba(0, 0, 0, 0.6), transparent), url("/images/home-categories3.png");
+    background: linear-gradient(rgba(0, 0, 0, 0.6), transparent), url("/images/home-categories3.png") no-repeat;
 
     .home-categories-order {
         margin-top: 54px;
     }
+}
+
+.home-categories .categories-item-three {
+    margin-top: 0;
+    background: linear-gradient(rgba(0, 0, 0, 0.6), transparent), url("/images/home-categories4.png") no-repeat;
+}
+
+.home-categories .categories-item-four {
+    margin-top: 0;
+    background: linear-gradient(rgba(0, 0, 0, 0.6), transparent), url("/images/home-categories5.png") no-repeat;
+}
+
+.home-categories .categories-main-two {
+    margin-top: -1px;
+    background: linear-gradient(rgba(0, 0, 0, 0.6), transparent), url("/images/home-categories6.png") no-repeat;
 }
 
 .home-categories .categories-price__orange {

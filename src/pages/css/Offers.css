@@ -1,0 +1,39 @@
+.offers-main {
+    margin-top: -115px;
+    padding-top: 301px;
+    padding-bottom: 301px;
+    background: url("/public/images/offers-main-bg.png") no-repeat;
+    text-align: center;
+    color: var(--white);
+}
+
+.offers-main-above {
+    font-size: 80px;
+    line-height: 108px;
+}
+
+.offers-main-title {
+    margin-top: 50px;
+    font-size: 135px;
+    line-height: 108px;
+    text-transform: uppercase;
+}
+
+
+
+.offers-content .home-categories-title {
+    width: 526px;
+    text-transform: none;
+}
+
+.offers-content-last  {
+    margin-top: -1px;
+
+    >div:nth-child(1) .home-categories-price {
+        top: -34px;
+    }
+
+    >div:nth-child(2) .home-categories-price {
+        top: -34px;
+    }
+}  
