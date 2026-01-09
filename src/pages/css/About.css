@@ -1,0 +1,55 @@
+.about-main {
+    margin-top: -115px;
+    padding-top: 301px;
+    padding-bottom: 300px;
+    background: url("/images/about-main-bg.png") no-repeat;
+    text-align: center;
+    color: var(--white);
+}
+
+.about-main-above {
+    font-size: 80px;
+    line-height: 108px;
+}
+
+.about-main-title {
+    margin-top: 50px;
+    font-size: 135px;
+    line-height: 108px;
+    text-transform: uppercase;
+}
+
+.about-info {
+    padding-top: 61px;
+    padding-bottom: 159px;
+    background: url("/images/about-info-bg.png") no-repeat;
+    text-align: center;
+    color: var(--white);
+}
+
+.about-info-title {
+    max-width: 1058px;
+    margin: 0 auto;
+    font-size: 100px;
+    line-height: 108px;
+}
+
+.about-info-subtitle {
+    max-width: 1145px;
+    margin: 76px auto 0;
+    font-weight: 600;
+    font-size: 50px;
+    line-height: 60px;
+}
+
+.about-info-desc {
+    max-width: 1145px;
+    margin: 60px auto 0;
+    font-weight: 500;
+    font-size: 40px;
+    line-height: 60px;
+}
+
+.about-offer {
+    margin-top: -105px;
+}
