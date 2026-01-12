@@ -1,0 +1,213 @@
+.franchise-main {
+    margin-top: -115px;
+    padding-top: 301px;
+    padding-bottom: 301px;
+    background: url("/images/franchise-main-bg.png") no-repeat;
+    text-align: center;
+    color: var(--white);
+}
+
+.franchise-main-above {
+    font-size: 80px;
+    line-height: 108px;
+}
+
+.franchise-main-title {
+    margin-top: 50px;
+    font-size: 135px;
+    line-height: 108px;
+    text-transform: uppercase;
+}
+
+.franchise-started {
+    margin-top: 106px;
+}
+
+.franchise-started-title {
+    font-weight: 400;
+    font-size: 100px;
+    line-height: 92px;
+    text-align: center;
+    color: #4D4D4D;
+}
+
+.franchise-started-desc {
+    max-width: 1145px;
+    margin: 50px auto 0;
+    font-size: 30px;
+    line-height: 49px;
+    text-align: center;
+    color: #414141;
+}
+
+.franchise-started-box {
+    margin-top: 10px;
+    padding-top: 69px;
+    padding-bottom: 100px;
+    padding-left: 30px;
+    background-color: #F4F4F4;
+    gap: 30px;
+}
+
+.franchise-started-item {
+    width: 675px;
+
+    .link {
+        display: block;
+        width: fit-content;
+        margin: 36px auto 0;
+        padding-top: 22px;
+        padding-bottom: 24px;
+        padding-left: 40px;
+        padding-right: 45px;
+        background-color: var(--white);
+        box-shadow: 0px 4px 4px rgba(0, 0, 0, 0.25);
+        border-radius: 50px;
+        font-weight: 700;
+        font-size: 36px;
+        line-height: 44px;
+        text-transform: uppercase;
+        color: #FAAB34;
+    }
+}
+
+.franchise-info {
+    padding-top: 61px;
+    padding-bottom: 200px;
+    background: url("/public/images/franchise-info-bg.png") no-repeat;
+    text-align: center;
+    color: var(--white);
+}
+
+.franchise-info-title {
+    max-width: 1058px;
+    margin: 0 auto;
+    font-size: 100px;
+    line-height: 108px;
+
+    &::before {
+        content: "";
+        display: block;
+        width: 0;
+        height: 92px;
+        margin: 0 auto 60px;
+        border: 8px solid var(--white);
+        box-shadow: inset 6px 4px 4px rgba(0, 0, 0, 0.15);
+    } 
+}
+
+.franchise-info-desc {
+    max-width: 1145px;
+    margin: 86px auto 0;
+    font-weight: 600;
+    font-size: 50px;
+    line-height: 60px;
+}
+
+.franchise-info-story {
+    display: block;
+    width: 287px;
+    margin: 131px auto 0;
+    padding-top: 22px;
+    padding-bottom: 24px;
+    background-color: var(--white);
+    border-radius: 50px;
+    font-weight: 700;
+    font-size: 36px;
+    line-height: 44px;
+    text-transform: uppercase;
+    color: #FAAB34;
+}
+
+.franchise-advantages {
+    padding-top: 100px;
+    padding-bottom: 32px;
+    padding-left: 36px;
+    background-color: #F4F4F4;
+    gap: 30px;
+}
+
+.franchise-advantages-item {
+    width: 438.09px;
+    text-align: center;
+    color: var(--black);
+
+    .title {
+        margin-top: 43px;
+        font-size: 35px;
+    }
+
+    .desc {
+        width: 438px;
+        margin: 47px auto 0;
+        font-size: 30px;
+    }
+
+    .more {
+        display: block;
+        width: 336px;
+        margin: 55px auto 0;
+        padding-top: 8px;
+        padding-bottom: 15px;
+        background-color: #017E0D;
+        border-radius: 50px;
+        font-weight: 700;
+        font-size: 32px;
+        line-height: 44px;
+        text-transform: uppercase;
+        color: var(--white);
+    }
+}
+
+.franchise-about {
+    margin-top: 68px;
+    margin-bottom: 31px;
+}
+
+.franchise-about-title {
+    font-weight: 400;
+    font-size: 100px;
+    line-height: 92px;
+    text-align: center;
+    color: #4D4D4D;
+
+    &::after {
+        content: "";
+        display: block;
+        width: 0;
+        height: 92.5px;
+        margin: 71px auto 0;
+        border: 4px solid #4D4D4D;
+    }
+}
+
+.franchise-about-box {
+    margin-left: 30px;
+    margin-right: 29px;
+
+    .divider {
+        width: 0;
+        height: 741px;
+        border: 1px solid #4D4D4D;
+    }
+}
+
+.franchise-about-item {
+    width: 627px;
+
+    .title {
+        width: 316px;
+        font-weight: 400;
+        font-size: 100px;
+        line-height: 92px;
+        text-align: center;
+        color: #FAAB34;
+    }
+
+    .desc {
+        margin-top: 37px;
+        font-size: 30px;
+        line-height: 48px;
+        color: var(--black);
+    }
+}

@@ -32,6 +32,16 @@
     margin: 0 auto;
     font-size: 100px;
     line-height: 108px;
+
+    &::before {
+        content: "";
+        display: block;
+        width: 0px;
+        height: 92px;
+        margin: 0 auto 60px;
+        border: 8px solid var(--white);
+        box-shadow: inset 6px 4px 4px rgba(0, 0, 0, 0.15);
+    }
 }
 
 .about-info-subtitle {
