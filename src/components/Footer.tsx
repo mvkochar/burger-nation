@@ -1,3 +1,4 @@
+import { Link } from 'react-router-dom'
 import './Footer.css'
 
 const Footer = () => {
@@ -6,12 +7,12 @@ const Footer = () => {
       <div className="d-f jc-sb align-center">
         <nav>
           <ul className="footer-nav d-f jc-sb">
-            <li className="footer-nav-item"><a href="">Home</a></li>
-            <li className="footer-nav-item"><a href="">Our Menu</a></li>
-            <li className="footer-nav-item"><a href="">Offers</a></li>
-            <li className="footer-nav-item"><a href="">About</a></li>
-            <li className="footer-nav-item"><a href="">Franchise</a></li>
-            <li className="footer-nav-item"><a href="">Contact</a></li>
+            <li className="footer-nav-item"><Link to="/">Home</Link></li>
+            <li className="footer-nav-item"><Link to="/menu">Our Menu</Link></li>
+            <li className="footer-nav-item"><Link to="/offers">Offers</Link></li>
+            <li className="footer-nav-item"><Link to="/about">About</Link></li>
+            <li className="footer-nav-item"><Link to="/franchise">Franchise</Link></li>
+            <li className="footer-nav-item"><Link to="/contact">Contact</Link></li>
           </ul>
         </nav>
         <div className="footer-social d-f">
